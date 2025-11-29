@@ -377,5 +377,4 @@ Para suporte, abra uma issue no repositório do projeto.
 ---
 
 **Desenvolvido com ❤️ para a comunidade ESP32**
-#   W P I o T  
- 
+#
